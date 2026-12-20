@@ -12,7 +12,7 @@ The legal centre for **Ágora**, a 16+ multifunctional app for culture, social m
 
 ```bash
 pnpm install
-pnpm dev        # http://localhost:3000
+pnpm dev        https://papagoiaba.netlify.app/
 ```
 
 ## Editing the legal text
